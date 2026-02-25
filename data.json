@@ -1,0 +1,377 @@
+{
+  "clinics": [
+    {
+      "id": 1,
+      "name": "Klinik Mayapada 1",
+      "type": "Klinik Umum",
+      "address": "Jl. H. R. Rasuna Said, Kav C-17",
+      "rating": 4.8,
+      "totalReviews": 1872,
+      "images": [
+        "/images/mayapada/main.jpg",
+        "/images/mayapada/room1.jpg",
+        "/images/mayapada/operation.jpg",
+        "/images/mayapada/exterior.jpg"
+      ],
+      "tabs": [
+        "Info Umum",
+        "Spesialis",
+        "Fasilitas",
+        "Review",
+        "Lokasi"
+      ],
+      "specialists": [
+        {
+          "id": 1,
+          "name": "Dr. Mawardi",
+          "specialization": "Cardiologist",
+          "rating": 4.9,
+          "totalReviews": 72,
+          "image": "/images/doctors/mawardi.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Dr. Jessica",
+          "specialization": "Orthopedi",
+          "rating": 4.8,
+          "totalReviews": 127,
+          "image": "/images/doctors/jessica.jpg"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "WiFi",
+          "icon": "wifi-icon"
+        },
+        {
+          "name": "AC",
+          "icon": "ac-icon"
+        },
+        {
+          "name": "Parkir",
+          "icon": "parking-icon"
+        },
+        {
+          "name": "Spa",
+          "icon": "spa-icon"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "userName": "Emily Anderson",
+          "rating": 5,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-15"
+        },
+        {
+          "id": 2,
+          "userName": "Emily Anderson",
+          "rating": 4,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-10"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Klinik Kemang",
+      "type": "Klinik Umum",
+      "address": "Jl. Kemang Raya No.9",
+      "rating": 4.9,
+      "totalReviews": 127,
+      "images": [
+        "/images/kemang/main.jpg",
+        "/images/kemang/room1.jpg",
+        "/images/kemang/operation.jpg",
+        "/images/kemang/exterior.jpg"
+      ],
+      "tabs": [
+        "Info Umum",
+        "Spesialis",
+        "Fasilitas",
+        "Review",
+        "Lokasi"
+      ],
+      "specialists": [
+        {
+          "id": 1,
+          "name": "Dr. Sarah",
+          "specialization": "General Practitioner",
+          "rating": 4.9,
+          "totalReviews": 85,
+          "image": "/images/doctors/sarah.jpg"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "WiFi",
+          "icon": "wifi-icon"
+        },
+        {
+          "name": "AC",
+          "icon": "ac-icon"
+        },
+        {
+          "name": "Parkir",
+          "icon": "parking-icon"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "userName": "John Doe",
+          "rating": 5,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-20"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Klinik Medika",
+      "type": "Klinik Gigi",
+      "address": "Jl. Kby Baru No.27",
+      "rating": 4.7,
+      "totalReviews": 5223,
+      "images": [
+        "/images/medika/main.jpg",
+        "/images/medika/dental-room.jpg",
+        "/images/medika/waiting-area.jpg",
+        "/images/medika/exterior.jpg"
+      ],
+      "tabs": [
+        "Info Umum",
+        "Spesialis",
+        "Fasilitas",
+        "Review",
+        "Lokasi"
+      ],
+      "specialists": [
+        {
+          "id": 1,
+          "name": "Dr. Robert",
+          "specialization": "Dental Surgeon",
+          "rating": 4.8,
+          "totalReviews": 156,
+          "image": "/images/doctors/robert.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Dr. Linda",
+          "specialization": "Orthodontist",
+          "rating": 4.9,
+          "totalReviews": 203,
+          "image": "/images/doctors/linda.jpg"
+        },
+        {
+          "id": 3,
+          "name": "Dr. Michael",
+          "specialization": "Periodontist",
+          "rating": 4.7,
+          "totalReviews": 178,
+          "image": "/images/doctors/michael.jpg"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "WiFi",
+          "icon": "wifi-icon"
+        },
+        {
+          "name": "AC",
+          "icon": "ac-icon"
+        },
+        {
+          "name": "Parkir",
+          "icon": "parking-icon"
+        },
+        {
+          "name": "X-Ray",
+          "icon": "xray-icon"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "userName": "Maria Garcia",
+          "rating": 5,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-18"
+        },
+        {
+          "id": 2,
+          "userName": "David Wilson",
+          "rating": 4,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-12"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Klinik Tanah Kusir",
+      "type": "Klinik THT",
+      "address": "Jl. Ampera Raya 67",
+      "rating": 5,
+      "totalReviews": 405,
+      "images": [
+        "/images/tanahkusir/main.jpg",
+        "/images/tanahkusir/examination-room.jpg",
+        "/images/tanahkusir/waiting-area.jpg",
+        "/images/tanahkusir/exterior.jpg"
+      ],
+      "tabs": [
+        "Info Umum",
+        "Spesialis",
+        "Fasilitas",
+        "Review",
+        "Lokasi"
+      ],
+      "specialists": [
+        {
+          "id": 1,
+          "name": "Dr. Amanda",
+          "specialization": "ENT Specialist",
+          "rating": 5,
+          "totalReviews": 189,
+          "image": "/images/doctors/amanda.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Dr. James",
+          "specialization": "Audiologist",
+          "rating": 4.9,
+          "totalReviews": 156,
+          "image": "/images/doctors/james.jpg"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "WiFi",
+          "icon": "wifi-icon"
+        },
+        {
+          "name": "AC",
+          "icon": "ac-icon"
+        },
+        {
+          "name": "Parkir",
+          "icon": "parking-icon"
+        },
+        {
+          "name": "Audiometry",
+          "icon": "audiometry-icon"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "userName": "Sophie Chen",
+          "rating": 5,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-14"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Klinik Ampera",
+      "type": "Klinik THT",
+      "address": "Jl. Ampera Raya 67",
+      "rating": 5,
+      "totalReviews": 405,
+      "images": [
+        "/images/ampera/main.jpg",
+        "/images/ampera/examination-room.jpg",
+        "/images/ampera/consultation-room.jpg",
+        "/images/ampera/exterior.jpg"
+      ],
+      "tabs": [
+        "Info Umum",
+        "Spesialis",
+        "Fasilitas",
+        "Review",
+        "Lokasi"
+      ],
+      "specialists": [
+        {
+          "id": 1,
+          "name": "Dr. Kevin",
+          "specialization": "ENT Surgeon",
+          "rating": 4.9,
+          "totalReviews": 167,
+          "image": "/images/doctors/kevin.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Dr. Rachel",
+          "specialization": "ENT Specialist",
+          "rating": 4.8,
+          "totalReviews": 143,
+          "image": "/images/doctors/rachel.jpg"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "WiFi",
+          "icon": "wifi-icon"
+        },
+        {
+          "name": "AC",
+          "icon": "ac-icon"
+        },
+        {
+          "name": "Parkir",
+          "icon": "parking-icon"
+        },
+        {
+          "name": "Audiometry",
+          "icon": "audiometry-icon"
+        },
+        {
+          "name": "Pharmacy",
+          "icon": "pharmacy-icon"
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "userName": "Thomas Brown",
+          "rating": 5,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-16"
+        },
+        {
+          "id": 2,
+          "userName": "Lisa Wang",
+          "rating": 5,
+          "comment": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae risus dui. Integer imperdiet sem ac ros ultrices tempor tortor.",
+          "date": "2024-01-11"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Semua"
+    },
+    {
+      "id": 2,
+      "name": "Umum"
+    },
+    {
+      "id": 3,
+      "name": "Mata"
+    },
+    {
+      "id": 4,
+      "name": "Gigi"
+    },
+    {
+      "id": 5,
+      "name": "THT"
+    }
+  ]
+}
